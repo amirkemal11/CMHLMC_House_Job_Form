@@ -1,0 +1,83 @@
+
+# ==========================================
+# CodeIgniter 3.1.9 - Git Ignore
+# ==========================================
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Database configuration
+/application/config/database.php
+/application/config/*/database.php
+
+# Local configuration
+/application/config/local/
+
+# Application cache
+/application/cache/*
+!/application/cache/index.html
+!/application/cache/.htaccess
+
+# Application logs
+/application/logs/*
+!/application/logs/index.html
+!/application/logs/.htaccess
+
+# Session files
+/application/sessions/*
+!/application/sessions/index.html
+
+# Composer dependencies
+/vendor/
+
+# Node dependencies
+/node_modules/
+
+# User uploaded files
+/uploads/*
+!/uploads/index.html
+!/uploads/.htaccess
+
+# Temporary files
+/tmp/
+/temp/
+*.tmp
+*.log
+
+# Database backups
+/backups/
+*.sql.gz
+*.sql.zip
+*.bak
+
+# IDE and editor files
+/.idea/
+/.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing cache
+.phpunit.result.cache
+# Application documents
+/assets/application-documents/*
+!/assets/application-documents/.gitkeep
+
+# Backend images
+/assets/backend/images/*
+!/assets/backend/images/.gitkeep
+#database
+/application/config/database.php
+!application/config/database.php.gitkeep
+
+/folder/assets/application-documents/*
+# Local backups and applicant uploads
+*.zip
+/New folder/assets/application-documents/
+/New folder/application/config/database.php

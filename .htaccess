@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Adjust this if your project folder name is different
+    RewriteBase /hireme/
+
+    # If the request is NOT for an existing file or directory
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Then send everything to index.php
+    RewriteRule ^(.*)$ index.php?/$1 [L,QSA]
+
+</IfModule>
